@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About-Us</title>
+    <style>
+      
+         header{     /*like the footer and adds an obvious header that contains the navigation*/
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #ebebeb; 
+            padding: 20px; 
+            border-style: solid;
+            border-width: 1px;
+        }
+         
+        p{ /*marginalizes the paragraph*/
+            margin: 15px;
+        }
+        h2{ /*does the same but with the header*/
+            margin: 20px;
+        }
+        #navigation {   /*styles the navigation links' text to the right with a word spacing of 60px*/
+            text-align: right;
+            word-spacing: 60px;
+          
+        }
+        #inf{   /*all the text, centers and makes it smaller than the viewport with extra space*/
+            background-color: #f9fcff; 
+            margin: 0 auto;  
+            max-width: 900px;
+            padding: 10px;
+            padding-bottom: 20%;
+        }
+         #footer {    /*adds a footer with a different backgroun color with padding of 20px*/
+  background-color: #dbdbdb;
+  padding: 20px;
+}
+
+.footer-content { /*adds two columns for the footer*/
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 20px;
+}
+
+.footer-left {    /*adds a padding of 20px*/
+  padding-right: 20px;
+}
+
+#references {/*adds extra space and pushes the text more to the right*/
+  padding-left: 20px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-title">  <!--div groups the logo picture and title together --->
+            <img src="logog.webp" width="80px" alt="H.O.P.E. Logo">
+            <h1>H.O.P.E.</h1>
+        </div>
+
+        <div id="navigation">   <!--specific id for the navigation links only--->
+            
+            <span><a href="index.html">Home</a></span>
+            <span><a href="news.html">News</a></span>
+            <span><a href="donate.html">Donate</a></span>
+        </div>
+    </header>
+
+<div id="inf">    <!--groups up all texts with the id inf excluding footer-->
+    <h2>
+        About Me
+    </h2>
+    <img src="me.webp" width="150px">
+    <p>
+        My name is Sofia Michelle D. Rana, and I am the main founder of HOPE. As a 
+        kid, I always felt empathy for those who live on the streets, with thoughts of 
+        what theyre actually capable of doing popping into my mind. I always believed 
+        that everyone, if cooperative, can make the world a better place with the 
+        right mindset. I believe that by sharing resources and time, I could help 
+        those in need to live up to their full potential. This is the main reason I 
+        decided to create this movement. 
+    </p>
+
+        </div>
+        <div id="footer">    <!--starts a new div for the footer--->
+  <h2>Operation Home the Homeless</h2>
+  <hr>
+
+  <div class="footer-content">    <!--both div classes seperate parts of footer for style--->
+    <div class="footer-left">
+      <h3>Other Links:</h3>   <!--links that lead to an outer site--->
+      <li><a href="https://www.unhcr.org/homelessness" target="_blank">UNHCR – Global Homelessness Support</a></li>
+      <li><a href="https://www.habitat.org/" target="_blank">Habitat for Humanity – Affordable Housing Worldwide</a></li>
+
+      <br><br><h3>Contact Us:</h3>
+      <p>Mindanao, Davao City, Chule Alley<br>0954-335-5532</p>
+    </div>
+
+    <div id="references"><!--new div for the references since we have to style them to the right side--->
+      <h3>References (links):</h3>
+      <ul>
+        <li><a href="https://pco.gov.ph/news_releases/pbbm-issues-eo-34-declaring-pambansang-pabahay-para-sa-pilipino-program-govt-flagship-program/">Pambansang Pabahay</a></li>
+        <li><a href="https://www.philstar.com/headlines/2023/07/19/2282243/marcos-orders-inventory-govt-lands-suitable-housing">Suitable Housing for the Philippines</a></li>
+        <li><a href="https://www.homelessworldcup.org/homelessness-statistics">Global Homelessness Statistics</a></li>
+        <li><a href="https://int.depaulcharity.org/news/homelessness-in-the-philippines-reflections-from-manila/">Philippine Homelessness</a></li>
+        <li><a href="https://www.esquiremag.ph/long-reads/features/philippines-top-10-most-homeless-people-world-a2512-20240201">Philippines as Top 10</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>
